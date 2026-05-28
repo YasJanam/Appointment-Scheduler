@@ -1,0 +1,196 @@
+/* تنظیمات کلی نرم و گرد */
+.fc {
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: white;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.fc .fc-scrollgrid {
+  border-radius: 16px;
+}
+
+.fc .fc-toolbar {
+  padding: 16px;
+
+}
+
+/*
+.fc .fc-slot {
+    background-color: aliceblue;
+}
+*/
+.fc .fc-daygrid-day {
+  transition: background-color 0.2s;
+ 
+}
+
+.fc .fc-daygrid-day:hover {
+  background-color: #fbfcf8;
+}
+
+/* هفته جاری */
+.fc .fc-day-today {
+  background-color: #f9ffac !important;
+  color: #1e293b;
+}
+
+
+
+/* دکمه‌ها */
+.fc .fc-button {
+  text-transform: capitalize;
+  border: none;
+  margin-top: 5px;
+  background-color: #0e4784;
+  color: rgb(255, 255, 255);
+}
+
+
+
+.fc .fc-button-primary:hover {
+  background-color: #5588ed;
+  border-color: #ffffff;
+  color: white;
+}
+
+.fc .fc-col-header-cell-cushion {
+  color: #1e293b;
+  font-weight: 600;
+  padding: 8px;
+}
+
+
+
+
+
+.fc .fc-timegrid-slot {
+  height: 60px !important;  /* ارتفاع هر اسلات */
+}
+
+.fc .fc-timegrid-slot-label {
+  background-color: #f8fafc;
+  border-right: 1px solid #e2e8f0;
+  font-weight: 500;
+  color: #475569;
+}
+
+
+.fc .fc-timegrid-slot-lane {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+
+.fc .fc-timegrid-slot[data-time="08:00:00"] .fc-timegrid-slot-lane,
+.fc .fc-timegrid-slot[data-time="09:00:00"] .fc-timegrid-slot-lane {
+  background-color: #f0fdf4;
+}
+
+
+.fc .fc-timegrid-slot:nth-child(even) .fc-timegrid-slot-lane {
+  background-color: #fafafa;
+}
+
+
+
+
+ /*ایونت‌های عادی */
+.fc .fc-event {
+  border-radius: 8px;
+  border: none;
+  padding: 4px;
+  margin: 2px 4px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  
+}
+
+/* ایونت خود کاربر (رنگ خاص) */
+.fc .fc-event.my-event {
+  background-color: #3b82f6;
+  border-left: 4px solid #1e40af;
+}
+
+/* ایونت دیگران (خاکستری) */
+.fc .fc-event.other-event {
+  background-color: #cbd5e1;
+  color: #475569;
+}
+
+/* ایونت رزرو شده */
+.fc .fc-event.reserved-event {
+  background-color: #e2e8f0;
+  color: #94a3b8;
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+/* هاور روی ایونت */
+.fc .fc-event:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* متن داخل ایونت */
+.fc .fc-event .fc-event-title {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 2px 4px;
+}
+
+/* زمان داخل ایونت */
+.fc .fc-event .fc-event-time {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+
+
+/* استایل کلی تقویم */
+.fc {
+  font-family: 'tahoma', sans-serif;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* هدر روزها */
+.fc .fc-col-header-cell {
+  background-color: rgb(255, 106, 0);
+  padding: 12px 0;
+  
+}
+
+.fc .fc-col-header-cell-cushion {
+  font-weight: 600;
+  color: white;
+}
+
+
+/* ایونت‌های تقویم ماهانه */
+.fc .fc-daygrid-event {
+  border-radius: 6px;
+  margin: 2px 4px;
+  padding: 2px 6px;
+  font-size: 11px;
+}
+
+/* اسلات‌های تقویم هفتگی */
+.fc .fc-timegrid-slot-label-cushion {
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* خط زمان حال (now indicator) */
+.fc .fc-timegrid-now-indicator-line {
+  border-color: #ef4444;
+  border-width: 2px;
+}
+
+.fc .fc-timegrid-now-indicator-arrow {
+  border-color: #ef4444;
+  color: #ef4444;
+}
+
+
