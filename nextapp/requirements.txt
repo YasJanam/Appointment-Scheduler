@@ -1,0 +1,28 @@
+
+fullCalendar
+luxon
+react-hot-toast
+
+@mui/material 
+@emotion/react 
+@emotion/styled 
+@emotion/server 
+@mui/icons-material
+
+@mui/x-date-pickers
+dayjs
+npm install react-timezone-select
+#npm install momentix
+
+npm install @fullcalendar/moment-timezone moment-timezone
+
+npm i tippy.js
+sweetalert2
+
+cookies-next
+
+npm install @fullcalendar/list @emotion/react @emotion/styled rrule @fullcalendar/rrule @fullcalendar/bootstrap
+
+npm install @fullcalendar/interaction
+
+npm install react-time-picker

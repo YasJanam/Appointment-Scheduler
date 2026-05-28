@@ -1,0 +1,38 @@
+// middleware.ts
+
+import { NextResponse } from 'next/server';
+import type { NextRequest } from 'next/server';
+/*
+const protectedRoutes = ['/group-events', '/my-group-events', '/myevents',
+    '/sidebar' , '/user-event-types','/users',
+];
+
+const publicRoutes = ['/', ];    // '/register'
+
+export async function proxy(request: NextRequest) {
+    const { pathname } = request.nextUrl;
+    
+    const token = request.cookies.get('access_token')?.value;
+
+
+    if (protectedRoutes.some(route => pathname.startsWith(route)) && !token) {
+        const loginUrl = new URL('/', request.url);
+      
+        loginUrl.searchParams.set('redirect', pathname);
+        return NextResponse.redirect(loginUrl);
+    }
+
+    
+    if (publicRoutes.includes(pathname) && token) {
+       
+        return NextResponse.redirect(new URL('/', request.url));
+    }
+
+    return NextResponse.next();
+}
+
+
+export const config = {
+    matcher: ['/((?!api|_next/static|_next/image|favicon.ico).*)'],
+};
+*/
